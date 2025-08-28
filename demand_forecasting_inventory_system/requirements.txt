@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+streamlit
+scikit-learn
+statsmodels
+tensorflow
+prophet
+pmdarima
+joblib

@@ -1,0 +1,16 @@
+{
+  "zip": "/mnt/data/demand_forecasting_inventory_step2_lstm.zip",
+  "models_dir_exists": true,
+  "fallback_dir_exists": true,
+  "training_stdout": [
+    "TensorFlow unavailable or failed; falling back to sklearn MLPRegressor. Error: TensorFlow/Keras is required to build the LSTM model.",
+    "TensorFlow unavailable or failed; falling back to sklearn MLPRegressor. Error: TensorFlow/Keras is required to build the LSTM model.",
+    "DONE [{'sku': 'SKU_A', 'framework': 'sklearn', 'model_path': 'fallback_models/mlp_SKU_A.joblib'}, {'sku': 'SKU_B', 'framework': 'sklearn', 'model_path': 'fallback_models/mlp_SKU_B.joblib'}]"
+  ],
+  "training_stderr": [
+    "/mnt/data/demand_forecasting_inventory/scripts/data_preprocessing.py:11: FutureWarning: The default value of numeric_only in DataFrameGroupBy.sum is deprecated. In a future version, numeric_only will default to False. Either specify numeric_only or select only columns which should be valid for the function.",
+    "  sub = sub.set_index(\"date\").resample(\"MS\").sum().reset_index()",
+    "/mnt/data/demand_forecasting_inventory/scripts/data_preprocessing.py:11: FutureWarning: The default value of numeric_only in DataFrameGroupBy.sum is deprecated. In a future version, numeric_only will default to False. Either specify numeric_only or select only columns which should be valid for the function.",
+    "  sub = sub.set_index(\"date\").resample(\"MS\").sum().reset_index()"
+  ]
+}
